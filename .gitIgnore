@@ -5,12 +5,5 @@
 bin/
 obj/
 
-# User-specific files
-*.user
-*.suo
 
-# Logs
-*.log
 
-# Publish folder
-publish/
